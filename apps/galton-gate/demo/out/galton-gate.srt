@@ -1,0 +1,83 @@
+1
+00:00:03,207 --> 00:00:09,662
+On Cyber Monday, fraud rules tuned for an ordinary Tuesday decline legitimate holiday
+
+2
+00:00:09,662 --> 00:00:14,447
+gifts while the manual queue backs up past the 15:00 pick wave.
+
+3
+00:00:14,897 --> 00:00:19,529
+Galton Gate turns the review queue into a live brass pegboard where
+
+4
+00:00:19,529 --> 00:00:24,507
+every order falls through nine named signals into twenty-one score bins.
+
+5
+00:00:25,552 --> 00:00:30,555
+Each peg glows in proportion to how often it fired in the last hour, and
+
+6
+00:00:30,555 --> 00:00:36,252
+switching to the Slack to wave lens highlights orders at risk of missing dispatch.
+
+7
+00:00:36,702 --> 00:00:42,352
+Ball size scales with order value so high-dollar exposure stands out immediately.
+
+8
+00:00:43,157 --> 00:00:48,123
+The Today panel ranks what needs attention right now: orders under
+
+9
+00:00:48,123 --> 00:00:54,367
+thirty minutes of slack, lead escalations, spiking pegs, and gift-pattern declines.
+
+10
+00:00:54,817 --> 00:00:58,485
+Selecting the tightest wave item highlights the order and
+
+11
+00:00:58,485 --> 00:01:01,767
+illuminates its exact bounce path through the pegs.
+
+12
+00:01:02,568 --> 00:01:07,285
+Switching View as to Reviewer steps back already-decided orders
+
+13
+00:01:07,285 --> 00:01:11,178
+so the queue focuses purely on unresolved decisions.
+
+14
+00:01:11,986 --> 00:01:16,998
+On the Review bench, CM-1001 shows its exact point breakdown, its value
+
+15
+00:01:16,998 --> 00:01:22,786
+of information against the six-dollar review cost, and a pack-cutoff hold warning.
+
+16
+00:01:23,236 --> 00:01:28,008
+Because only eleven minutes remain before the wave departs, Galton Gate
+
+17
+00:01:28,008 --> 00:01:31,906
+holds it to the next wave rather than ever auto-approving.
+
+18
+00:01:32,723 --> 00:01:38,086
+In Gate keeper, the Fraud lead can slide the decline gate from eighty-five down
+
+19
+00:01:38,086 --> 00:01:43,313
+to seventy to preview the impact on declines, expected loss, and gift orders.
+
+20
+00:01:43,763 --> 00:01:47,753
+Nothing is saved until the lead explicitly confirms the new gates.
+
+21
+00:01:48,554 --> 00:01:55,254
+Galton Gate: transparent signal scores, expected-value triage, and zero missed pick waves.
